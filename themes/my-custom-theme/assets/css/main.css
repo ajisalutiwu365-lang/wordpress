@@ -1,0 +1,1094 @@
+/* =========================
+   Base
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+    color: #111827;
+    background: #f4f7fb;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+}
+
+p {
+    margin-top: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* =========================
+   Header
+========================= */
+
+.site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.site-header__inner {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.site-logo {
+    font-size: 22px;
+    font-weight: 700;
+    text-decoration: none;
+    color: #111827;
+}
+
+.site-nav__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.site-nav__list a {
+    font-size: 15px;
+    color: #111827;
+    text-decoration: none;
+}
+
+.site-nav__list a:hover {
+    color: #2563eb;
+}
+
+/* =========================
+   Home Page
+========================= */
+
+.site-main {
+    min-height: 70vh;
+}
+
+.hero {
+    padding: 80px 0 60px;
+}
+
+.hero h1 {
+    max-width: 760px;
+    margin: 0 0 20px;
+    font-size: 42px;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.hero p {
+    max-width: 680px;
+    margin: 0;
+    font-size: 18px;
+    color: #4b5563;
+}
+
+.services {
+    padding: 20px 0 80px;
+}
+
+.services h2 {
+    margin: 0 0 24px;
+    font-size: 30px;
+    line-height: 1.25;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.service-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.service-card h3 {
+    margin: 0 0 12px;
+    font-size: 22px;
+}
+
+.service-card p {
+    margin: 0;
+    color: #4b5563;
+}
+
+/* =========================
+   Page Template
+========================= */
+
+.page-main {
+    background: #f4f7fb;
+}
+
+.page-header {
+    padding: 64px 0 32px;
+}
+
+.breadcrumb {
+    margin: 0 0 16px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.breadcrumb a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.page-title {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+.page-content {
+    padding: 0 0 80px;
+}
+
+.page-content .container {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.page-content h2 {
+    margin-top: 32px;
+    font-size: 28px;
+}
+
+.page-content h2:first-child {
+    margin-top: 0;
+}
+
+.page-content p {
+    color: #374151;
+}
+
+/* =========================
+   Footer
+========================= */
+
+.site-footer {
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 24px 0;
+}
+
+.site-footer p {
+    margin: 0;
+    color: #4b5563;
+}
+
+/* =========================
+   Tablet
+========================= */
+
+@media (min-width: 768px) {
+    .site-header__inner {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hero {
+        padding: 100px 0 80px;
+    }
+
+    .hero h1 {
+        font-size: 56px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .page-title {
+        font-size: 48px;
+    }
+
+    .page-content .container {
+        padding: 40px;
+    }
+}
+
+/* =========================
+   Desktop
+========================= */
+
+@media (min-width: 1024px) {
+    .hero {
+        padding: 120px 0 100px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =========================
+   Single Post Template
+========================= */
+
+.single-main {
+    background: #f4f7fb;
+}
+
+.single-header {
+    padding: 64px 0 32px;
+}
+
+.single-title {
+    max-width: 860px;
+    margin: 0 0 16px;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+.single-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.single-content {
+    padding: 0 0 80px;
+}
+
+.single-content .container {
+    max-width: 860px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+.single-content h2 {
+    margin-top: 40px;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+.single-content h3 {
+    margin-top: 32px;
+    font-size: 24px;
+    line-height: 1.35;
+}
+
+.single-content p {
+    color: #374151;
+}
+
+.single-content a {
+    color: #2563eb;
+}
+
+.single-content ul,
+.single-content ol {
+    padding-left: 24px;
+}
+
+.single-content li {
+    margin-bottom: 8px;
+}
+
+.single-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+    .single-title {
+        font-size: 48px;
+    }
+
+    .single-content .container {
+        padding: 48px;
+    }
+}
+
+/* =========================
+   Single Post Template
+   文章详情页样式
+========================= */
+
+/* 文章详情页整体背景 */
+.single-main {
+    background: #f4f7fb;
+}
+
+/* 文章头部区域：包含面包屑、文章标题、发布时间 */
+.single-header {
+    padding: 64px 0 32px;
+}
+
+/*
+   文章标题：
+   控制最大宽度，避免长标题在大屏幕上太宽。
+   文章页的 h1 是 SEO 核心标题。
+*/
+.single-title {
+    max-width: 860px;
+    margin: 0 0 16px;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+/* 文章发布时间、更新时间 */
+.single-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* 文章正文外层区域 */
+.single-content {
+    padding: 0 0 80px;
+}
+
+/*
+   文章正文容器：
+   文章内容不适合太宽，所以这里最大宽度设为 860px。
+   这样阅读体验比 1120px 宽度更好。
+*/
+.single-content .container {
+    max-width: 860px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+/* 正文里的二级标题 */
+.single-content h2 {
+    margin-top: 40px;
+    font-size: 30px;
+    line-height: 1.3;
+}
+
+/* 正文里的三级标题 */
+.single-content h3 {
+    margin-top: 32px;
+    font-size: 24px;
+    line-height: 1.35;
+}
+
+/* 正文段落 */
+.single-content p {
+    color: #374151;
+}
+
+/* 正文链接 */
+.single-content a {
+    color: #2563eb;
+}
+
+/* 正文列表 */
+.single-content ul,
+.single-content ol {
+    padding-left: 24px;
+}
+
+.single-content li {
+    margin-bottom: 8px;
+}
+
+/* 正文图片：防止图片超出内容区域 */
+.single-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* 平板及以上屏幕优化 */
+@media (min-width: 768px) {
+    .single-title {
+        font-size: 48px;
+    }
+
+    .single-content .container {
+        padding: 48px;
+    }
+}
+
+/* =========================
+   Archive Template
+   文章列表页 / 分类页 / 标签页样式
+========================= */
+
+/* 归档页整体背景 */
+.archive-main {
+    background: #f4f7fb;
+}
+
+/* 归档页顶部区域：面包屑、标题、描述 */
+.archive-header {
+    padding: 64px 0 32px;
+}
+
+/*
+   归档页 H1 标题：
+   用于显示当前分类、标签或归档标题。
+*/
+.archive-title {
+    margin: 0;
+    font-size: 40px;
+    line-height: 1.2;
+    letter-spacing: -0.03em;
+}
+
+/* 归档描述：后台分类描述会显示在这里 */
+.archive-description {
+    max-width: 760px;
+    margin-top: 16px;
+    color: #4b5563;
+}
+
+/* 文章列表外层区域 */
+.archive-content {
+    padding: 0 0 80px;
+}
+
+/*
+   文章卡片网格：
+   默认手机端一列，后面通过媒体查询变成两列或三列。
+*/
+.post-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* 单个文章卡片 */
+.post-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+/* 文章卡片标题 */
+.post-card__title {
+    margin: 0 0 12px;
+    font-size: 24px;
+    line-height: 1.35;
+}
+
+/* 文章标题链接 */
+.post-card__title a {
+    color: #111827;
+    text-decoration: none;
+}
+
+/* 鼠标悬停时标题变色 */
+.post-card__title a:hover {
+    color: #2563eb;
+}
+
+/* 文章日期、分类等元信息 */
+.post-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    margin-bottom: 16px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* 元信息里的分类链接 */
+.post-card__meta a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* 文章摘要 */
+.post-card__excerpt {
+    color: #374151;
+}
+
+/* 避免摘要里的最后一段产生多余底部间距 */
+.post-card__excerpt p:last-child {
+    margin-bottom: 0;
+}
+
+/* 阅读全文链接 */
+.post-card__readmore {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* 阅读全文 hover 效果 */
+.post-card__readmore:hover {
+    text-decoration: underline;
+}
+
+/* 分页区域 */
+.archive-pagination {
+    margin-top: 40px;
+}
+
+/* WordPress 默认分页列表 */
+.archive-pagination .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* 分页数字和上一页下一页 */
+.archive-pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    color: #111827;
+    text-decoration: none;
+}
+
+/* 当前页分页样式 */
+.archive-pagination .page-numbers.current {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+/* 没有文章时的提示 */
+.archive-empty {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+}
+
+/* 平板及以上：文章卡片两列 */
+@media (min-width: 768px) {
+    .archive-title {
+        font-size: 48px;
+    }
+
+    .post-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 电脑端：文章卡片三列 */
+@media (min-width: 1024px) {
+    .post-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* =========================================================
+   Contact Page Template
+   联系我们页自定义模板样式
+   对应文件：page-templates/template-contact.php
+========================================================= */
+
+/* 联系页整体背景 */
+.contact-page {
+    background: #f8fafc;
+}
+
+/* 联系页统一内容宽度 */
+.contact-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Hero Section
+   联系页顶部介绍区域
+========================================================= */
+
+/* 联系页顶部 Hero 区域 */
+.contact-hero {
+    padding: 88px 20px 64px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+/* Hero 小标签 */
+.contact-hero__label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Hero 主标题 */
+.contact-hero__title {
+    margin: 0 0 20px;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+/* Hero 描述文字 */
+.contact-hero__description {
+    max-width: 740px;
+    margin: 0 auto;
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Page Content
+   后台编辑器正文区域
+========================================================= */
+
+/* 后台正文内容外层 */
+.contact-content {
+    padding: 0 20px 48px;
+}
+
+/* 后台正文内容卡片 */
+.contact-content .contact-page__inner {
+    padding: 36px 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+}
+
+/* 后台正文段落 */
+.contact-content p {
+    margin: 0 0 18px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 后台正文最后一段去掉底部间距 */
+.contact-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   Main Contact Section
+   联系方式和表单区域
+========================================================= */
+
+/* 联系主区域外层 */
+.contact-main {
+    padding: 56px 20px;
+}
+
+/* 联系主区域两栏布局 */
+.contact-main__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* 左侧联系信息 */
+.contact-info {
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 通用区块标题 */
+.contact-section-header {
+    margin-bottom: 28px;
+}
+
+/* 居中区块标题 */
+.contact-section-header--center {
+    text-align: center;
+}
+
+/* 区块小标签 */
+.contact-section-header__label {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 区块标题 */
+.contact-section-header__title {
+    margin: 0 0 14px;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* 区块说明文字 */
+.contact-section-header__text {
+    margin: 0;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 联系信息卡片列表 */
+.contact-info__cards {
+    display: grid;
+    gap: 16px;
+}
+
+/* 单个联系信息卡片 */
+.contact-info-card {
+    padding: 22px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+/* 联系信息卡片标题 */
+.contact-info-card__title {
+    margin: 0 0 10px;
+    color: #0f172a;
+    font-size: 20px;
+    line-height: 1.35;
+}
+
+/* 联系信息卡片文字 */
+.contact-info-card__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 右侧表单盒子 */
+.contact-form-box {
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 表单盒子标题 */
+.contact-form-box__title {
+    margin: 0 0 14px;
+    color: #0f172a;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+/* 表单盒子说明 */
+.contact-form-box__text {
+    margin: 0 0 24px;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* 表单占位区域 */
+.contact-form-placeholder {
+    display: flex;
+    min-height: 260px;
+    padding: 28px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background: #f8fafc;
+    border: 1px dashed #94a3b8;
+    border-radius: 18px;
+}
+
+/* 表单占位主文字 */
+.contact-form-placeholder__text {
+    margin: 0 0 10px;
+    color: #0f172a;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* 表单占位提示文字 */
+.contact-form-placeholder__hint {
+    margin: 0;
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   Contact Process Section
+   沟通准备区域
+========================================================= */
+
+/* 沟通准备区域 */
+.contact-process {
+    padding: 56px 20px 88px;
+    background: #ffffff;
+}
+
+/* 沟通准备列表 */
+.contact-process-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个沟通准备项 */
+.contact-process-item {
+    padding: 28px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+/* 沟通准备序号 */
+.contact-process-item__number {
+    display: inline-flex;
+    margin-bottom: 16px;
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* 沟通准备标题 */
+.contact-process-item__title {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: #0f172a;
+}
+
+/* 沟通准备文字 */
+.contact-process-item__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 900px) {
+    /* 平板端联系主区域改成单列 */
+    .contact-main__grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 平板端沟通准备列表改成单列 */
+    .contact-process-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    /* 移动端缩小 Hero 间距 */
+    .contact-hero {
+        padding: 64px 16px 48px;
+    }
+
+    /* 移动端缩小 Hero 标题 */
+    .contact-hero__title {
+        font-size: 36px;
+    }
+
+    /* 移动端缩小 Hero 描述 */
+    .contact-hero__description {
+        font-size: 16px;
+    }
+
+    /* 移动端正文区域 */
+    .contact-content {
+        padding: 0 16px 40px;
+    }
+
+    /* 移动端正文卡片 */
+    .contact-content .contact-page__inner {
+        padding: 28px 22px;
+    }
+
+    /* 移动端联系主区域 */
+    .contact-main {
+        padding: 48px 16px;
+    }
+
+    /* 移动端联系信息和表单盒子 */
+    .contact-info,
+    .contact-form-box {
+        padding: 28px 22px;
+    }
+
+    /* 移动端标题缩小 */
+    .contact-section-header__title,
+    .contact-form-box__title {
+        font-size: 26px;
+    }
+
+    /* 移动端沟通准备区域 */
+    .contact-process {
+        padding: 48px 16px 64px;
+    }
+}
+
+/* =========================================================
+   Site Footer
+   全站页脚样式
+   对应文件：footer.php
+========================================================= */
+
+/* 页脚整体 */
+.site-footer {
+    background: #0f172a;
+    color: #cbd5e1;
+}
+
+/* 页脚主要内容区域 */
+.site-footer__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 56px 20px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 40px;
+}
+
+/* 网站名称 */
+.site-footer__title {
+    margin: 0 0 14px;
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+/* 网站简介 */
+.site-footer__description {
+    margin: 0;
+    max-width: 360px;
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 页脚区块标题 */
+.site-footer__heading {
+    margin: 0 0 16px;
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+/* 页脚链接列表 */
+.site-footer__links {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+/* 页脚列表项 */
+.site-footer__links li {
+    margin-bottom: 10px;
+    color: #94a3b8;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* 页脚链接 */
+.site-footer__links a {
+    color: #94a3b8;
+    text-decoration: none;
+}
+
+/* 页脚链接悬停 */
+.site-footer__links a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* 页脚底部版权区域 */
+.site-footer__bottom {
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    padding: 20px;
+    text-align: center;
+}
+
+/* 版权文字 */
+.site-footer__copyright {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 900px) {
+    /* 平板端页脚改成两列 */
+    .site-footer__inner {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    /* 网站介绍占满一行 */
+    .site-footer__brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    /* 移动端页脚改成单列 */
+    .site-footer__inner {
+        grid-template-columns: 1fr;
+        padding: 44px 16px;
+        gap: 28px;
+    }
+
+    .site-footer__bottom {
+        padding: 18px 16px;
+    }
+}

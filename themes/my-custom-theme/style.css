@@ -1,0 +1,1687 @@
+/*
+Theme Name: My Custom Theme
+Author: Glass
+Version: 1.0
+Description: 我的第一个代码开发 WordPress 主题
+*/
+/* 404 Page */
+.error-404 {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    background: #f8fafc;
+}
+
+.error-404__inner {
+    max-width: 720px;
+    width: 100%;
+    text-align: center;
+    background: #ffffff;
+    padding: 56px 32px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+.error-404__label {
+    margin: 0 0 16px;
+    font-size: 72px;
+    line-height: 1;
+    font-weight: 800;
+    color: #2563eb;
+    letter-spacing: -0.05em;
+}
+
+.error-404__title {
+    margin: 0 0 16px;
+    font-size: 36px;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+.error-404__text {
+    margin: 0 auto 32px;
+    max-width: 560px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #475569;
+}
+
+.error-404__search {
+    max-width: 480px;
+    margin: 0 auto 32px;
+}
+
+.error-404__search form {
+    display: flex;
+    gap: 10px;
+}
+
+.error-404__search input[type="search"] {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.error-404__search input[type="submit"],
+.error-404__search button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.error-404__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.error-404__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.error-404__button:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+.error-404__link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.error-404__link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .error-404 {
+        padding: 56px 16px;
+    }
+
+    .error-404__inner {
+        padding: 40px 20px;
+    }
+
+    .error-404__label {
+        font-size: 56px;
+    }
+
+    .error-404__title {
+        font-size: 28px;
+    }
+
+    .error-404__search form {
+        flex-direction: column;
+    }
+
+    .error-404__search input[type="submit"],
+    .error-404__search button {
+        width: 100%;
+    }
+}
+
+/* Search Page */
+.search-page {
+    padding: 72px 20px;
+    background: #f8fafc;
+    min-height: 60vh;
+}
+
+.search-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.search-page__header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.search-page__label {
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.search-page__title {
+    margin: 0 0 16px;
+    font-size: 40px;
+    line-height: 1.25;
+    color: #0f172a;
+}
+
+.search-page__title span {
+    color: #2563eb;
+}
+
+.search-page__description {
+    margin: 0 auto 28px;
+    max-width: 620px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.search-page__form,
+.search-no-results__form {
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.search-page__form form,
+.search-no-results__form form {
+    display: flex;
+    gap: 10px;
+}
+
+.search-page__form input[type="search"],
+.search-page__form input[type="text"],
+.search-no-results__form input[type="search"],
+.search-no-results__form input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    height: 46px;
+    padding: 0 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #ffffff;
+    color: #0f172a;
+    outline: none;
+}
+
+.search-page__form input[type="search"]:focus,
+.search-page__form input[type="text"]:focus,
+.search-no-results__form input[type="search"]:focus,
+.search-no-results__form input[type="text"]:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+
+.search-page__form input[type="submit"],
+.search-page__form button,
+.search-no-results__form input[type="submit"],
+.search-no-results__form button {
+    height: 46px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+.search-results-list {
+    display: grid;
+    gap: 20px;
+}
+
+.search-result-card {
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+.search-result-card__title {
+    margin: 0 0 12px;
+    font-size: 24px;
+    line-height: 1.35;
+}
+
+.search-result-card__title a {
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.search-result-card__title a:hover {
+    color: #2563eb;
+}
+
+.search-result-card__meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.search-result-card__excerpt {
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.search-result-card__excerpt p {
+    margin: 0;
+}
+
+.search-result-card__more {
+    display: inline-flex;
+    margin-top: 18px;
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.search-result-card__more:hover {
+    text-decoration: underline;
+}
+
+.search-page__pagination {
+    margin-top: 36px;
+}
+
+.search-page__pagination .nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-page__pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 40px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 10px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    text-decoration: none;
+}
+
+.search-page__pagination .page-numbers.current {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.search-page__pagination a.page-numbers:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.search-no-results {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 32px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+.search-no-results__title {
+    margin: 0 0 14px;
+    font-size: 28px;
+    color: #0f172a;
+}
+
+.search-no-results__text {
+    margin: 0 auto 28px;
+    max-width: 520px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.search-no-results__button {
+    display: inline-flex;
+    margin-top: 24px;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.search-no-results__button:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+@media (max-width: 640px) {
+    .search-page {
+        padding: 56px 16px;
+    }
+
+    .search-page__title {
+        font-size: 30px;
+    }
+
+    .search-page__form form,
+    .search-no-results__form form {
+        flex-direction: column;
+    }
+
+    .search-page__form input[type="submit"],
+    .search-page__form button,
+    .search-no-results__form input[type="submit"],
+    .search-no-results__form button {
+        width: 100%;
+    }
+
+    .search-result-card {
+        padding: 22px;
+    }
+
+    .search-no-results {
+        padding: 40px 20px;
+    }
+}
+
+/* =========================================================
+   Page Template
+   普通页面模板样式
+   用于控制 page.php 页面，比如关于我们、服务、案例、联系我们
+========================================================= */
+
+/* 普通页面整体背景和最小高度 */
+.page-content {
+    background: #f8fafc;
+    min-height: 60vh;
+}
+
+/* 页面顶部标题区域 */
+.page-content__header {
+    padding: 72px 20px 40px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+/* 页面内容统一宽度容器 */
+.page-content__inner {
+    max-width: 920px;
+    margin: 0 auto;
+}
+
+/* 页面上方的小标签，比如 Page */
+.page-content__label {
+    margin: 0 0 12px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 页面主标题 */
+.page-content__title {
+    margin: 0;
+    font-size: 42px;
+    line-height: 1.25;
+    color: #0f172a;
+}
+
+/* 页面正文外层区域 */
+.page-content__body {
+    padding: 0 20px 80px;
+}
+
+/* 页面正文白色卡片 */
+.page-content__body .page-content__inner {
+    padding: 48px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.06);
+}
+
+/* 页面正文段落 */
+.page-content__body p {
+    margin: 0 0 20px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 页面正文中的二级标题 */
+.page-content__body h2 {
+    margin: 36px 0 16px;
+    font-size: 28px;
+    line-height: 1.35;
+    color: #0f172a;
+}
+
+/* 页面正文中的三级标题 */
+.page-content__body h3 {
+    margin: 28px 0 14px;
+    font-size: 22px;
+    line-height: 1.4;
+    color: #0f172a;
+}
+
+/* 页面正文中的列表 */
+.page-content__body ul,
+.page-content__body ol {
+    margin: 0 0 24px 24px;
+    color: #334155;
+    line-height: 1.9;
+}
+
+/* 页面正文中的列表项 */
+.page-content__body li {
+    margin-bottom: 8px;
+}
+
+/* 页面正文中的链接 */
+.page-content__body a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+/* 页面正文链接悬停状态 */
+.page-content__body a:hover {
+    text-decoration: underline;
+}
+
+/* 页面正文中的图片 */
+.page-content__body img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 14px;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 640px) {
+    /* 移动端缩小标题区域上下间距 */
+    .page-content__header {
+        padding: 56px 16px 32px;
+    }
+
+    /* 移动端缩小页面标题字号 */
+    .page-content__title {
+        font-size: 32px;
+    }
+
+    /* 移动端缩小正文区域外边距 */
+    .page-content__body {
+        padding: 0 16px 56px;
+    }
+
+    /* 移动端缩小正文卡片内边距 */
+    .page-content__body .page-content__inner {
+        padding: 32px 22px;
+    }
+}
+
+/* =========================================================
+   Services Page Template
+   服务页自定义模板样式
+   对应文件：page-templates/template-services.php
+========================================================= */
+
+/* 服务页整体背景 */
+.service-page {
+    background: #f8fafc;
+}
+
+/* 服务页统一内容宽度 */
+.service-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Hero Section
+   服务页顶部介绍区域
+========================================================= */
+
+/* 顶部 Hero 区域 */
+.service-hero {
+    padding: 88px 20px 64px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+/* Hero 小标签 */
+.service-hero__label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Hero 主标题 */
+.service-hero__title {
+    margin: 0 0 20px;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+/* Hero 描述文字 */
+.service-hero__description {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Page Content
+   后台编辑器正文区域
+========================================================= */
+
+/* 后台正文内容外层 */
+.service-content {
+    padding: 0 20px 48px;
+}
+
+/* 当后台正文有内容时，显示成白色卡片 */
+.service-content .service-page__inner {
+    padding: 36px 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+}
+
+/* 后台正文段落 */
+.service-content p {
+    margin: 0 0 18px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 后台正文最后一个段落去掉底部间距 */
+.service-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   Section Header
+   通用区块标题样式
+========================================================= */
+
+/* 区块标题整体 */
+.service-section-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+/* 区块小标签 */
+.service-section-header__label {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 区块标题 */
+.service-section-header__title {
+    margin: 0 0 14px;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* 区块说明文字 */
+.service-section-header__text {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Service Cards
+   服务卡片区域
+========================================================= */
+
+/* 服务列表区域 */
+.service-list {
+    padding: 56px 20px;
+}
+
+/* 服务卡片网格 */
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个服务卡片 */
+.service-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 服务卡片标题 */
+.service-card__title {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.35;
+    color: #0f172a;
+}
+
+/* 服务卡片描述 */
+.service-card__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Process Section
+   服务流程区域
+========================================================= */
+
+/* 流程区域 */
+.service-process {
+    padding: 56px 20px;
+    background: #ffffff;
+}
+
+/* 流程列表 */
+.process-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个流程项 */
+.process-item {
+    padding: 28px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+/* 流程序号 */
+.process-item__number {
+    display: inline-flex;
+    margin-bottom: 16px;
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* 流程标题 */
+.process-item__title {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: #0f172a;
+}
+
+/* 流程说明 */
+.process-item__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   CTA Section
+   联系引导区域
+========================================================= */
+
+/* CTA 外层 */
+.service-cta {
+    padding: 72px 20px 88px;
+}
+
+/* CTA 白色盒子 */
+.service-cta__box {
+    padding: 48px 32px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+/* CTA 标题 */
+.service-cta__title {
+    margin: 0 0 16px;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* CTA 文本 */
+.service-cta__text {
+    max-width: 640px;
+    margin: 0 auto 28px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CTA 按钮 */
+.service-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* CTA 按钮悬停 */
+.service-cta__button:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 900px) {
+    /* 平板端服务卡片改成单列 */
+    .service-cards,
+    .process-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    /* 移动端缩小 Hero 间距 */
+    .service-hero {
+        padding: 64px 16px 48px;
+    }
+
+    /* 移动端缩小 Hero 标题 */
+    .service-hero__title {
+        font-size: 36px;
+    }
+
+    /* 移动端缩小 Hero 描述 */
+    .service-hero__description {
+        font-size: 16px;
+    }
+
+    /* 移动端正文区域 */
+    .service-content {
+        padding: 0 16px 40px;
+    }
+
+    /* 移动端正文卡片 */
+    .service-content .service-page__inner {
+        padding: 28px 22px;
+    }
+
+    /* 移动端服务列表和流程区域 */
+    .service-list,
+    .service-process {
+        padding: 48px 16px;
+    }
+
+    /* 移动端区块标题 */
+    .service-section-header__title {
+        font-size: 28px;
+    }
+
+    /* 移动端 CTA */
+    .service-cta {
+        padding: 56px 16px 64px;
+    }
+
+    .service-cta__box {
+        padding: 40px 22px;
+    }
+
+    .service-cta__title {
+        font-size: 26px;
+    }
+}
+
+/* =========================================================
+   Cases Page Template
+   案例页自定义模板样式
+   对应文件：page-templates/template-cases.php
+========================================================= */
+
+/* 案例页整体背景 */
+.cases-page {
+    background: #f8fafc;
+}
+
+/* 案例页统一内容宽度 */
+.cases-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Hero Section
+   案例页顶部介绍区域
+========================================================= */
+
+/* 案例页顶部 Hero 区域 */
+.cases-hero {
+    padding: 88px 20px 64px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+/* Hero 小标签 */
+.cases-hero__label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Hero 主标题 */
+.cases-hero__title {
+    margin: 0 0 20px;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+/* Hero 描述文字 */
+.cases-hero__description {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Page Content
+   后台编辑器正文区域
+========================================================= */
+
+/* 后台正文内容外层 */
+.cases-content {
+    padding: 0 20px 48px;
+}
+
+/* 后台正文内容卡片 */
+.cases-content .cases-page__inner {
+    padding: 36px 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+}
+
+/* 后台正文段落 */
+.cases-content p {
+    margin: 0 0 18px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 后台正文最后一段去掉底部间距 */
+.cases-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   Section Header
+   通用区块标题样式
+========================================================= */
+
+/* 区块标题整体 */
+.cases-section-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+/* 区块小标签 */
+.cases-section-header__label {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 区块标题 */
+.cases-section-header__title {
+    margin: 0 0 14px;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* 区块说明文字 */
+.cases-section-header__text {
+    max-width: 680px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Case Cards
+   案例卡片区域
+========================================================= */
+
+/* 案例列表区域 */
+.cases-list {
+    padding: 56px 20px;
+}
+
+/* 案例卡片网格 */
+.case-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个案例卡片 */
+.case-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 案例分类标签 */
+.case-card__category {
+    display: inline-flex;
+    margin: 0 0 16px;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* 案例标题 */
+.case-card__title {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.35;
+    color: #0f172a;
+}
+
+/* 案例描述 */
+.case-card__text {
+    margin: 0 0 20px;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 案例元信息区域 */
+.case-card__meta {
+    display: grid;
+    gap: 8px;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* 案例元信息单行 */
+.case-card__meta span {
+    color: #334155;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================================================
+   Method Section
+   案例方法区域
+========================================================= */
+
+/* 方法区域 */
+.cases-method {
+    padding: 56px 20px;
+    background: #ffffff;
+}
+
+/* 方法列表 */
+.case-method-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个方法项 */
+.case-method-item {
+    padding: 28px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+/* 方法序号 */
+.case-method-item__number {
+    display: inline-flex;
+    margin-bottom: 16px;
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* 方法标题 */
+.case-method-item__title {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: #0f172a;
+}
+
+/* 方法说明 */
+.case-method-item__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   CTA Section
+   联系引导区域
+========================================================= */
+
+/* CTA 外层 */
+.cases-cta {
+    padding: 72px 20px 88px;
+}
+
+/* CTA 白色盒子 */
+.cases-cta__box {
+    padding: 48px 32px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+/* CTA 标题 */
+.cases-cta__title {
+    margin: 0 0 16px;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* CTA 描述 */
+.cases-cta__text {
+    max-width: 640px;
+    margin: 0 auto 28px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CTA 按钮 */
+.cases-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* CTA 按钮悬停 */
+.cases-cta__button:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 900px) {
+    /* 平板端案例卡片和方法列表改为单列 */
+    .case-cards,
+    .case-method-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    /* 移动端缩小 Hero 间距 */
+    .cases-hero {
+        padding: 64px 16px 48px;
+    }
+
+    /* 移动端缩小 Hero 标题 */
+    .cases-hero__title {
+        font-size: 36px;
+    }
+
+    /* 移动端缩小 Hero 描述 */
+    .cases-hero__description {
+        font-size: 16px;
+    }
+
+    /* 移动端正文区域 */
+    .cases-content {
+        padding: 0 16px 40px;
+    }
+
+    /* 移动端正文卡片 */
+    .cases-content .cases-page__inner {
+        padding: 28px 22px;
+    }
+
+    /* 移动端案例列表和方法区域 */
+    .cases-list,
+    .cases-method {
+        padding: 48px 16px;
+    }
+
+    /* 移动端区块标题 */
+    .cases-section-header__title {
+        font-size: 28px;
+    }
+
+    /* 移动端 CTA */
+    .cases-cta {
+        padding: 56px 16px 64px;
+    }
+
+    .cases-cta__box {
+        padding: 40px 22px;
+    }
+
+    .cases-cta__title {
+        font-size: 26px;
+    }
+}
+
+/* =========================================================
+   About Page Template
+   关于我们页自定义模板样式
+   对应文件：page-templates/template-about.php
+========================================================= */
+
+/* 关于我们页整体背景 */
+.about-page {
+    background: #f8fafc;
+}
+
+/* 关于我们页统一内容宽度 */
+.about-page__inner {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+/* =========================================================
+   Hero Section
+   关于我们页顶部介绍区域
+========================================================= */
+
+/* 顶部 Hero 区域 */
+.about-hero {
+    padding: 88px 20px 64px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+/* Hero 小标签 */
+.about-hero__label {
+    margin: 0 0 14px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* Hero 主标题 */
+.about-hero__title {
+    margin: 0 0 20px;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+/* Hero 描述文字 */
+.about-hero__description {
+    max-width: 780px;
+    margin: 0 auto;
+    color: #475569;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Page Content
+   后台编辑器正文区域
+========================================================= */
+
+/* 后台正文内容外层 */
+.about-content {
+    padding: 0 20px 48px;
+}
+
+/* 后台正文内容卡片 */
+.about-content .about-page__inner {
+    padding: 36px 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+}
+
+/* 后台正文段落 */
+.about-content p {
+    margin: 0 0 18px;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 后台正文最后一段去掉底部间距 */
+.about-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   Intro Section
+   我们是谁区域
+========================================================= */
+
+/* 我们是谁区域 */
+.about-intro {
+    padding: 56px 20px;
+}
+
+/* 两栏布局 */
+.about-intro__grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* 左侧内容卡片 */
+.about-intro__content {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 通用小标签 */
+.about-section-label {
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 我们是谁标题 */
+.about-intro__title {
+    margin: 0 0 18px;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* 我们是谁段落 */
+.about-intro__text {
+    margin: 0 0 18px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* 最后一段去掉底部间距 */
+.about-intro__text:last-child {
+    margin-bottom: 0;
+}
+
+/* 右侧重点卡片 */
+.about-intro__card {
+    padding: 40px;
+    background: #2563eb;
+    border-radius: 20px;
+    color: #ffffff;
+    box-shadow: 0 16px 40px rgba(37, 99, 235, 0.18);
+}
+
+/* 右侧卡片标题 */
+.about-intro__card-title {
+    margin: 0 0 22px;
+    font-size: 26px;
+    line-height: 1.35;
+    color: #ffffff;
+}
+
+/* 右侧列表 */
+.about-intro__list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* 右侧列表项 */
+.about-intro__list li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================================================
+   Section Header
+   通用区块标题样式
+========================================================= */
+
+/* 区块标题整体 */
+.about-section-header {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+/* 区块小标签 */
+.about-section-header__label {
+    margin: 0 0 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #2563eb;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+/* 区块标题 */
+.about-section-header__title {
+    margin: 0 0 14px;
+    font-size: 34px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* 区块说明文字 */
+.about-section-header__text {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Values Section
+   工作理念区域
+========================================================= */
+
+/* 工作理念区域 */
+.about-values {
+    padding: 56px 20px;
+}
+
+/* 理念卡片网格 */
+.about-value-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个理念卡片 */
+.about-value-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.05);
+}
+
+/* 理念卡片标题 */
+.about-value-card__title {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.35;
+    color: #0f172a;
+}
+
+/* 理念卡片文字 */
+.about-value-card__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   Process Section
+   工作方式区域
+========================================================= */
+
+/* 工作方式区域 */
+.about-process {
+    padding: 56px 20px;
+    background: #ffffff;
+}
+
+/* 工作步骤列表 */
+.about-process-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* 单个工作步骤 */
+.about-process-item {
+    padding: 28px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+/* 工作步骤序号 */
+.about-process-item__number {
+    display: inline-flex;
+    margin-bottom: 16px;
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+/* 工作步骤标题 */
+.about-process-item__title {
+    margin: 0 0 12px;
+    font-size: 21px;
+    color: #0f172a;
+}
+
+/* 工作步骤说明 */
+.about-process-item__text {
+    margin: 0;
+    color: #475569;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================================
+   CTA Section
+   联系引导区域
+========================================================= */
+
+/* CTA 外层 */
+.about-cta {
+    padding: 72px 20px 88px;
+}
+
+/* CTA 白色盒子 */
+.about-cta__box {
+    padding: 48px 32px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
+}
+
+/* CTA 标题 */
+.about-cta__title {
+    margin: 0 0 16px;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #0f172a;
+}
+
+/* CTA 文本 */
+.about-cta__text {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: #475569;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* CTA 按钮 */
+.about-cta__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 22px;
+    border-radius: 999px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* CTA 按钮悬停 */
+.about-cta__button:hover {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+/* =========================================================
+   Responsive
+   移动端适配
+========================================================= */
+
+@media (max-width: 900px) {
+    /* 平板端两栏改成单列 */
+    .about-intro__grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 平板端卡片列表改成单列 */
+    .about-value-cards,
+    .about-process-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    /* 移动端缩小 Hero 间距 */
+    .about-hero {
+        padding: 64px 16px 48px;
+    }
+
+    /* 移动端缩小 Hero 标题 */
+    .about-hero__title {
+        font-size: 36px;
+    }
+
+    /* 移动端缩小 Hero 描述 */
+    .about-hero__description {
+        font-size: 16px;
+    }
+
+    /* 移动端正文区域 */
+    .about-content {
+        padding: 0 16px 40px;
+    }
+
+    /* 移动端正文卡片 */
+    .about-content .about-page__inner {
+        padding: 28px 22px;
+    }
+
+    /* 移动端关于介绍区域 */
+    .about-intro {
+        padding: 48px 16px;
+    }
+
+    /* 移动端卡片内边距 */
+    .about-intro__content,
+    .about-intro__card {
+        padding: 28px 22px;
+    }
+
+    /* 移动端介绍标题 */
+    .about-intro__title {
+        font-size: 28px;
+    }
+
+    /* 移动端区块 */
+    .about-values,
+    .about-process {
+        padding: 48px 16px;
+    }
+
+    /* 移动端区块标题 */
+    .about-section-header__title {
+        font-size: 28px;
+    }
+
+    /* 移动端 CTA */
+    .about-cta {
+        padding: 56px 16px 64px;
+    }
+
+    .about-cta__box {
+        padding: 40px 22px;
+    }
+
+    .about-cta__title {
+        font-size: 26px;
+    }
+}
+    
